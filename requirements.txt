@@ -1,0 +1,12 @@
+pyspark==3.5.3
+delta-spark==3.2.0
+azure-eventhub==5.15.1
+azure-cosmos==4.17.2
+azure-identity==1.27.1
+azure-ai-contentsafety==1.0.0
+azure-storage-blob==12.31.1
+streamlit==1.68.0
+pandas==3.1.2
+openai==3.74.1
+python-dotenv==1.2.4
+ruff==0.6.9
